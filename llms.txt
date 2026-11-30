@@ -1,4 +1,4 @@
-# TFSA Guide
+# TFSA Simplified
 
 > A free guide for Canadians: what a TFSA is, how much room you have, what you can hold, and the rules — in plain words.
 
@@ -12,3 +12,4 @@
 - [About](https://tfsasimplified.ca/about.html)
 - [Contact](https://tfsasimplified.ca/contact.html)
 - [Privacy Policy](https://tfsasimplified.ca/privacy.html)
+- [TFSA Limit 2027: $7,500](https://tfsasimplified.ca/tfsa-limit-2027.html)

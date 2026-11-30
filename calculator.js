@@ -1,14 +1,14 @@
 // TFSA contribution-room calculator (tfsasimplified.ca).
-// Annual TFSA dollar limits, 2009-2026 (Canada Revenue Agency).
+// Annual TFSA dollar limits, 2009-2027 (Canada Revenue Agency).
 // Runs entirely in the browser: nothing you type leaves your computer.
 var TFSA_LIMITS = {
   2009: 5000, 2010: 5000, 2011: 5000, 2012: 5000,
   2013: 5500, 2014: 5500, 2015: 10000,
   2016: 5500, 2017: 5500, 2018: 5500,
   2019: 6000, 2020: 6000, 2021: 6000, 2022: 6000,
-  2023: 6500, 2024: 7000, 2025: 7000, 2026: 7000
+  2023: 6500, 2024: 7000, 2025: 7000, 2026: 7000, 2027: 7500
 };
-var LAST_YEAR = 2026;
+var LAST_YEAR = 2027;
 
 function fmt(n) {
   return "$" + n.toLocaleString("en-CA");
@@ -54,7 +54,7 @@ function calculate(birthYear, residencyYear) {
   var summary = [
     ["First eligible year", firstYear],
     ["Years of room", rows.length],
-    ["2026 limit", fmt(TFSA_LIMITS[LAST_YEAR])]
+    ["2027 limit", fmt(TFSA_LIMITS[LAST_YEAR])]
   ];
   summary.forEach(function (pair) {
     var dt = document.createElement("dt");
@@ -72,7 +72,7 @@ function run() {
   // number, so the button works as soon as a valid year is typed.
   var year = parseInt(document.getElementById("dob-year").value, 10);
   if (isNaN(year) || year < 1900 || year > LAST_YEAR) {
-    showError("Please type your birth year (1900–2026).");
+    showError("Please type your birth year (1900–2027).");
     return;
   }
   var resVal = document.getElementById("residency-year").value;
@@ -80,7 +80,7 @@ function run() {
   if (resVal !== "") {
     residencyYear = parseInt(resVal, 10);
     if (isNaN(residencyYear) || residencyYear < 1900 || residencyYear > LAST_YEAR) {
-      showError("Please type the year you became a resident (1900–2026), or leave it blank.");
+      showError("Please type the year you became a resident (1900–2027), or leave it blank.");
       return;
     }
   }
